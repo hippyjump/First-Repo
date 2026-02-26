@@ -18,5 +18,5 @@ plt.grid(True)
 # -------------------------------
 # 3. Save the plot to a file
 # -------------------------------
-plt.savefig("stationary_ts.png", dpi=300) #dpi stands for dots per inch, 300 is high
+plt.savefig("noise.png", dpi=300) #dpi stands for dots per inch, 300 is high
 plt.show()
